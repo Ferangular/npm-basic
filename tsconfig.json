@@ -3,7 +3,7 @@
     /* Basic Options */
     "target": "es6",
     "module": "commonjs",
-    "target": "esnext",
+    "rootDir": "./lib",
     "types": [],
     // For nodejs:
     // "lib": ["esnext"],

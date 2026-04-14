@@ -13,5 +13,5 @@ export declare class Contador {
     /**
      * CUenta de 0 hasta el límite establecido
      */
-    start(): import("rxjs/internal/Observable").Observable<string>;
+    start(tiempoIntervalo?: number): import("rxjs/internal/Observable").Observable<string>;
 }

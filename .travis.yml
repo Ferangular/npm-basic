@@ -1,0 +1,24 @@
+language: node_js
+node_js:
+  - "22"
+  - "18"
+  - "16"
+
+branches:
+  only:
+  - feat/15_cronometro
+
+cache:
+  directories:
+    - node_modules
+
+install:
+  - npm install
+
+script:
+  - npm run build
+  - npm test
+
+# Send coverage data to Coveralls
+after_success:
+  - npm run cover
